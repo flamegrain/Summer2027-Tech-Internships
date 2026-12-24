@@ -1,0 +1,39 @@
+name: Daily Sync Verified Internships
+
+on:
+  schedule:
+    # Runs daily at 14:30 UTC (after InternPing D1 sync completes)
+    - cron: '30 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-lists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Refresh README & curated track lists from InternPing public API
+        run: python scripts/sync_readme.py
+
+      - name: Commit and push updated listings if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "InternPing Bot"
+            git config user.email "bot@internping.com"
+            git add README.md README.zh-CN.md lists/
+            git commit -m "chore(feed): sync $(date -u +'%Y-%m-%d') verified internships"
+            git push
+          else
+            echo "No changes detected."
+          fi
