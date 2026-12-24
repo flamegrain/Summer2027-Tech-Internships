@@ -41,7 +41,7 @@
 
 ---
 
-## 📊 Live Market Pulse (Updated `2026-12-24 14:49 UTC`)
+## 📊 Live Market Pulse (Updated `2026-12-24 14:50 UTC`)
 
 - **Active Verified Openings:** `1,681` across `611+` North America employers (`+286` new drops in the last 7 days)
 - **Disclosed Hourly Pay:** Median **`$45.6/hr`** across `277` roles with verified pay ranges
@@ -146,4 +146,4 @@ Need **custom company watchlists** (e.g. OpenAI, Anthropic, Stripe, Jane Street)
 - Spot a closed link or missing employer? [Open an Issue](https://github.com/flamegrain/Summer2027-Tech-Internships/issues/new/choose) or report directly on any card at [internping.com](https://internping.com/?utm_source=github&utm_medium=readme&utm_campaign=summer2027&utm_content=hero_cta).
 - ⭐ **Star this repo** to support daily free updates for the 2026 & 2027 recruiting seasons!
 
-<sub>Powered by <a href="https://internping.com/?utm_source=github&utm_medium=readme&utm_campaign=summer2027&utm_content=hero_cta">InternPing · 实习雷达</a> · Operated by FLANEXUS TRADING LIMITED · Last synced: 2026-12-24 14:49 UTC</sub>
+<sub>Powered by <a href="https://internping.com/?utm_source=github&utm_medium=readme&utm_campaign=summer2027&utm_content=hero_cta">InternPing · 实习雷达</a> · Operated by FLANEXUS TRADING LIMITED · Last synced: 2026-12-24 14:50 UTC</sub>

@@ -1,7 +1,7 @@
 # 💰 Highest Disclosed Pay Tech & Quant Internships ($/hr)
 
 > Ranked strictly by verified employer-disclosed compensation from official job descriptions (zero estimates or crowdsourced guesses).  
-> **Last synced:** `2026-12-24 14:49 UTC` · Showing top **60** verified roles · **[Explore all 1,681+ live internships on InternPing →](https://internping.com/?sal=1&sort=salary&utm_source=github&utm_medium=track_list&utm_campaign=summer2027&utm_content=open_filter)**
+> **Last synced:** `2026-12-24 14:50 UTC` · Showing top **60** verified roles · **[Explore all 1,681+ live internships on InternPing →](https://internping.com/?sal=1&sort=salary&utm_source=github&utm_medium=track_list&utm_campaign=summer2027&utm_content=open_filter)**
 
 ⬅️ [Back to Main List (All Tracks)](../README.md) · [简体中文主榜](../README.zh-CN.md) · ⚡ [Get Instant Alerts ($29 Season Pass)](https://internping.com/pricing?utm_source=github&utm_medium=track_list&utm_campaign=summer2027&utm_content=pro_cta)
 

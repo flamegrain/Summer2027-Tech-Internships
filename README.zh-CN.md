@@ -25,7 +25,7 @@
 
 ---
 
-## 📊 实时北美实习行情（更新于 `2026-12-24 14:49 UTC`）
+## 📊 实时北美实习行情（更新于 `2026-12-24 14:50 UTC`）
 
 - **全库在招核验岗位：** `1,681` 岗，覆盖 `611+` 家北美企业（近 7 天新上 `+286` 岗）
 - **官方披露薪资：** 整体中位时薪 **`$45.6/小时`**（共 `277` 个明确披露薪资的岗位）
@@ -124,4 +124,4 @@
 ---
 
 ⭐ **觉得有帮助欢迎点个 Star**，每天自动同步最新北美核验岗位！  
-<sub>由 <a href="https://internping.com/?utm_source=github&utm_medium=readme_zh&utm_campaign=summer2027&utm_content=hero_cta&lang=zh">InternPing · 实习雷达</a> 每日自动更新 · 更新时间：2026-12-24 14:49 UTC</sub>
+<sub>由 <a href="https://internping.com/?utm_source=github&utm_medium=readme_zh&utm_campaign=summer2027&utm_content=hero_cta&lang=zh">InternPing · 实习雷达</a> 每日自动更新 · 更新时间：2026-12-24 14:50 UTC</sub>
